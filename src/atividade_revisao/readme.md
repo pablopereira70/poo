@@ -17,7 +17,7 @@ Essa atividade busca criar um sistema simples de gerenciamento de um jogo de bat
 
 ## Hierarquia de classes
 
-![Diagrama de classes](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/pablopereira70/poo/tree/main/src/atividade_revisao/diagrama.puml)
+![Diagrama de classes](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/pablopereira70/poo/blob/main/src/atividade_revisao/diagrama.puml)
 
 ## Classe jogador
 

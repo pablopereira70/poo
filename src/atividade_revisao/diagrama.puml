@@ -1,0 +1,38 @@
+@startuml hierarquia de Classes 
+
+class Jogador{
+    - _id: number
+    - _nome: string
+    - _vida: number
+    - _forcaAtaque: number
+
+    + atacar(adversario: Jogador): void
+    + receberDano(valor: number): void
+    + estaVivo(): boolean
+    + recuperarVida(valor: number): void
+}
+
+class Guerreiro{
+    - _bonusAtaque: number
+    + atacar(adversario: Jogador): void
+}
+
+class Mago{
+    - _mana: number
+    + atacar(adversario: Jogador): void
+    + recuperarMana(valor: number): void
+}
+
+class Jogo{
+    - _jogadores: Jogador[]
+    - indice(id: number): number
+    + incluir(jogador: Jogador): boolean
+    + consultar(id: number): Jogador | null
+    + excluir(id: number): boolean, ...
+}
+
+Mago --|> Jogador
+Guerreiro --|> Jogador
+Jogo o-- Jogador
+
+@enduml

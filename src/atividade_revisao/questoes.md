@@ -14,7 +14,7 @@ Não, pois o _forcaAtaque é um atributo privado que pode ser acessado diretamen
 ```
 **4. Por que não foi implementado um método set para a propriedade vida?**
 ```text
-Para que o princípio de encapsulamento não seja ferido. Além de utilizando métodos eu posso impedir valores inválidos, já que um set dá o poder de alterar a vida à vontade.
+Para que o princípio de encapsulamento não seja ferido. Além de que utilizando métodos eu posso impedir valores inválidos, já que um set dá o poder de alterar a vida à vontade.
 ```
 **5. Qual a finalidade da palavra reservada `super()` nos construtores das subclasses?**
 ```text
